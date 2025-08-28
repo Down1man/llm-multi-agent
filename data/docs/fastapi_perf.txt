@@ -1,0 +1,3 @@
+For high-performance Python services: prefer async frameworks (FastAPI), use connection pooling,
+and optimize database queries. Use pydantic for validation and write integration tests.
+Performance can be measured using benchmarks and profiling tools.

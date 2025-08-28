@@ -1,0 +1,2 @@
+ML models should be tracked with MLflow or similar. Store model artifacts and version experiments.
+Use feature stores for repeatability, and ensure reproducible training with seeds and deterministic pipelines.

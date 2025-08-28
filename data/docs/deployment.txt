@@ -1,0 +1,3 @@
+Deployment and containerization are critical for production readiness.
+We use Docker and Kubernetes to package services. Helm charts make deployments repeatable.
+Observability is achieved via Prometheus and Grafana. CI/CD pipelines automate building and deployment.
